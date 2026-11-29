@@ -1,0 +1,26 @@
+﻿name: week14_deployment_monitoring
+description: "A Flutter project for Week 14 Deployment and Monitoring."
+publish_to: 'none'
+
+version: 1.1.0+2
+
+environment:
+  sdk: ^3.13.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^2.4.3
+  http: ^1.1.0
+  flutter_secure_storage: ^9.0.0
+  firebase_core: ^3.0.0
+  firebase_analytics: ^11.0.0
+  firebase_crashlytics: ^4.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
